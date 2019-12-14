@@ -1,12 +1,14 @@
 v1.1.0 introduced the long awaited Discord Integration feature, allowing users to get even more out of ezApps!
 
 **The webhook**
-_Discord_
+***
+Discord
 * Right click your server --> Settings --> Webhooks
 * "Create Webhook"
 * Name it "ezApps", and select the channel you want the webhook to post in. _(Note: This channel should be viewable by everyone.)_
 * Copy the link given.
-_ezApps_
+***
+ezApps
 * Admin Navigation --> Settings
 * Paste the link you copied into the "Discord Webhook" input.
 * "Update Settings"
